@@ -1,4 +1,15 @@
 {
-  "repos": {},
-  "changes": {}
+  "changes": {
+    "CibersoLab/hestia_client_frontend#53": {
+      "author": "JaviHernandezCiberso",
+      "merged_pre_at": "2026-12-04T09:09:27Z",
+      "pr_number": 53,
+      "prod_at": null,
+      "promotion_pr": null,
+      "repo": "CibersoLab/hestia_client_frontend",
+      "title": "Add changelog section to README",
+      "url": "https://github.com/CibersoLab/hestia_client_frontend/pull/53"
+    }
+  },
+  "repos": {}
 }
