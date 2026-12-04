@@ -11,5 +11,9 @@
       "url": "https://github.com/CibersoLab/hestia_client_frontend/pull/53"
     }
   },
-  "repos": {}
+  "repos": {
+    "CibersoLab/hestia_client_frontend": {
+      "prod_sha": "35317dd446386db03c4be5425f862467b5589299"
+    }
+  }
 }
