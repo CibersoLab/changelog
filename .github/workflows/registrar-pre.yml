@@ -20,7 +20,7 @@ jobs:
       - name: Actualizar ledger y changelog
         env:
           PAYLOAD: ${{ toJson(github.event.client_payload) }}
-        run: python3 scripts/ledger.py
+        run: python3 scripts/ledger.py pre
 
       - name: Guardar cambios
         run: |
