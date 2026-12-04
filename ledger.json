@@ -9,6 +9,17 @@
       "repo": "CibersoLab/hestia_client_frontend",
       "title": "Add changelog section to README",
       "url": "https://github.com/CibersoLab/hestia_client_frontend/pull/53"
+    },
+    "CibersoLab/hestia_client_frontend#54": {
+      "author": "JaviHernandezCiberso",
+      "merged_pre_at": "2026-12-04T10:20:16Z",
+      "pr_number": 54,
+      "prod_at": null,
+      "promotion_pr": null,
+      "repo": "CibersoLab/hestia_client_frontend",
+      "tipo": "pr",
+      "title": "Add GitHub Actions workflow for PROD changelog notifications",
+      "url": "https://github.com/CibersoLab/hestia_client_frontend/pull/54"
     }
   },
   "repos": {
